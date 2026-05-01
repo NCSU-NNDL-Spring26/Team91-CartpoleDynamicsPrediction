@@ -1,1 +1,1 @@
-# DICNet (Dynamics In Cartpole Network)
+# Forward Dynamics Prediction for Cartpole Network
